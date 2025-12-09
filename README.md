@@ -1,3 +1,6 @@
 # demo
 this is my first git repository
-Author = Ritika
+
+<br>
+
+Author = Ritika Kumawat
